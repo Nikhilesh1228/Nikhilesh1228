@@ -1,37 +1,33 @@
 <h1 align="center">Hi, I'm Nikhilesh Sriram Ruthala 👋</h1>
-<h3 align="center">AI/ML Engineer • Computer Vision • NLP • Software Engineering</h3>
+<h3 align="center">Backend &amp; Cloud Software Engineer • Agentic AI (MCP, RAG, HITL, Evals) • Java &amp; Python</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Exploring+Machine+Learning+%26+Deep+Learning;Working+with+NLP+%26+Computer+Vision;Turning+ideas+into+real-world+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3776AB&center=true&vCenter=true&width=640&lines=Building+scalable+backend+APIs+%26+microservices;Engineering+MCP%2C+RAG%2C+HITL+%26+AI+evals;Shipping+cloud-native+systems+with+K8s+%26+Terraform;Turning+ideas+into+production-grade+software" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 💫 About Me
 
-I'm a Computer Science undergraduate passionate about building **AI-powered applications and practical software systems**. My primary interests are **Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Backend Development**.
+I'm a Computer Science undergraduate focused on **Backend Engineering, Distributed Systems, Cloud Infrastructure, and Applied Agentic AI**. I design APIs and event-driven services in **Java (Spring Boot)** and **Python (FastAPI)**, and build reliable AI workflows with **MCP, grounded RAG, skills &amp; hooks, Human-in-the-Loop (HITL) approvals, and automated evals**.
 
-- 🎓 B.Tech Computer Science & Engineering
-- 🤖 Focused on **AI/ML, Deep Learning, NLP & Computer Vision**
-- 💻 Building practical AI and software engineering projects
-- 🧠 Exploring **Generative AI and Explainable AI**
-- ⚙️ Interested in backend development, APIs, cloud and DevOps
-- 📚 Currently strengthening **DSA, problem solving and software engineering**
-- 🚀 Always learning, building and experimenting
+- 🎓 B.Tech in Computer Science &amp; Engineering (SPSU)
+- ⚙️ Designing **REST, GraphQL, and WebSocket APIs** backed by PostgreSQL, Redis, MongoDB, Elasticsearch, and Kafka
+- 🤖 Building **Agentic AI backends** featuring MCP servers (JSON-RPC 2.0), TF-IDF/vector RAG, pre/post hooks, HITL gates, and Pytest evals
+- ☁️ Deploying cloud-native services with **Docker, Kubernetes, ArgoCD, AWS Terraform IaC, Prometheus, Grafana, and GitHub Actions**
+- 📚 Actively sharpening **DSA, system design, and production backend architecture**
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Backend &amp; AI Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| ⚖️ [**AI Court Judgment Classifier**](https://github.com/Nikhilesh1228/Ai-court-judgement-classifier) | NLP-based system for analyzing and classifying court judgments with AI-powered text processing | Python / NLP / BERT / T5 |
-| 🛒 [**CommercePulse**](https://github.com/Nikhilesh1228/commercepulse) | E-commerce backend with APIs, search, caching, authentication and distributed components | FastAPI / GraphQL / Redis / PostgreSQL / MongoDB |
-| 🛡️ [**DeployGuard**](https://github.com/Nikhilesh1228/deployguard) | Cloud-native deployment governance and incident management system | Python / FastAPI / Kubernetes / Terraform |
-| 🌱 [**PlantDoc-AI**](https://github.com/Nikhilesh1228/PlantDoc-AI-chatbot) | AI-powered plant disease diagnosis using leaf images and text-based symptoms | Python / Deep Learning / Computer Vision / NLP |
-| 🎓 [**Xebia-LMS**](https://github.com/Nikhilesh1228/Xebia-LMS) | Learning Management System focused on full-stack application development | Next.js / Spring Boot / JavaScript |
-
-> 🔭 I'm particularly interested in projects where **AI meets real-world software engineering** — from intelligent applications and computer vision systems to scalable backend services.
+| 🛒 [**CommercePulse**](https://github.com/Nikhilesh1228/commercepulse) | AI-enabled e-commerce backend with hybrid REST/GraphQL APIs, row-locked checkout, outbox Kafka events, grounded RAG recommendations, MCP server, skills/hooks, HITL refund &amp; price-drop approvals, and automated evals | FastAPI / GraphQL / MCP / RAG / Kafka / Redis / PostgreSQL / Elasticsearch |
+| 🚚 [**RelayRoute**](https://github.com/Nikhilesh1228/relayroute) | Real-time delivery &amp; relay-handoff backend with WebSockets, Redis GEO proximity tracking, Kafka transactional outbox, ETA/policy RAG, MCP server, HITL dispatch approvals, and evals | FastAPI / WebSockets / Redis GEO / Kafka / MCP / HITL / PostgreSQL / MongoDB |
+| 🛡️ [**DeployGuard**](https://github.com/Nikhilesh1228/deployguard) | Cloud-native deployment governance &amp; incident management API with rollout state machines, SRE runbook RAG, MCP server, RBAC/HITL release approvals, Kubernetes, AWS Terraform, and Prometheus/Grafana | FastAPI / Kubernetes / Terraform / ArgoCD / MCP / RAG / HITL / PostgreSQL |
+| 🧠 [**Enterprise RAG Platform**](https://github.com/Nikhilesh1228/enterprise-rag-intelligence-platform) | Modular document intelligence RAG API with page-preserving chunking, MMR retrieval, citation validation, prompt-injection resilience, and 66 automated Pytest tests | FastAPI / ChromaDB / Sentence Transformers / Gemini / Docker |
+| 🎓 [**Xebia-LMS**](https://github.com/Nikhilesh1228/Xebia-LMS) | Multi-tenant Learning Management System backend and portal built with Spring Boot, PostgreSQL + Flyway, Redis caching, RBAC, and Next.js | Java 17 / Spring Boot / PostgreSQL / Redis / Next.js |
 
 ---
 
@@ -39,40 +35,32 @@ I'm a Computer Science undergraduate passionate about building **AI-powered appl
 
 <p align="center">
 
+  <img src="https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-</p>
-
-<p align="center">
-
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-
-</p>
-
-<p align="center">
-
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 
 </p>
 
 <p align="center">
 
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG%20%26%20Evals-412991?style=for-the-badge" />
+
+</p>
+
+<p align="center">
+
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
 
 </p>
 
@@ -80,32 +68,20 @@ I'm a Computer Science undergraduate passionate about building **AI-powered appl
 
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 
 </p>
 
 ---
 
-### 🏆 Experience & Certifications
+### 🏆 Experience &amp; Highlights
 
-- 💼 **Infosys Springboard — AI/ML Internship**
+- 💼 **Xebia — Full Stack AI Developer Intern** *(Java 17 / Spring Boot 3.2 LMS, PostgreSQL, Redis, RBAC, LLM search)*
+- 🤖 **Infosys Springboard — AI/ML Intern** *(CNN computer vision pipelines + symptom validation)*
 - 🏗️ **Forage — Solutions Architecture Job Simulation**
-- 🤖 Built AI applications involving **Computer Vision and NLP**
-- 🚀 Hands-on experience with machine learning models, APIs, databases and deployment
-
----
-
-### 📚 Currently Learning
-
-- 🧩 Data Structures & Algorithms
-- 🤖 Advanced Machine Learning & Deep Learning
-- 👁️ Computer Vision & Image Processing
-- 🧠 NLP & Generative AI
-- ⚙️ Backend Development & System Design
-- ☁️ Cloud Computing & DevOps
-- 🏗️ Scalable Software Architecture
+- 🧪 All flagship backend repos enforce **Ruff, strict Mypy, Alembic migrations, and automated Pytest + AI eval suites** via GitHub Actions CI
 
 ---
 
@@ -139,5 +115,5 @@ I'm a Computer Science undergraduate passionate about building **AI-powered appl
 ---
 
 <p align="center">
-  <i>🚀 Building AI. Learning continuously. Turning ideas into real-world applications.</i>
+  <i>🚀 Building reliable backends, cloud systems, and grounded agentic AI.</i>
 </p>
